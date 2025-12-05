@@ -1,0 +1,157 @@
+
+body {
+  font-family: 'Lora', serif;
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+  line-height: 1.7;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #D4A017;
+}
+
+a:hover {
+  color: #B88A10;
+  text-decoration: underline;
+}
+
+
+h1 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 2.3rem;
+  color: #D4A017;
+  margin-bottom: 20px;
+}
+
+h1 i {
+  font-size: 1.5rem;
+  color: #D4A017;
+  margin-left: 8px;
+}
+
+h2 {
+  font-size: 1.7rem;
+  color: #D4A017;
+  margin-top: 20px;
+}
+
+h3 {
+  font-size: 1.3rem;
+  color: #1A1A1A;
+  margin-top: 25px;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+
+.card-white,
+.card {
+  background-color: white;
+  padding: 40px;
+  margin: 40px 0;
+  border-radius: 12px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+.photo-ronde {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px 0;
+  border: 4px solid #D4A017;
+}
+
+
+.btn {
+  display: inline-block;
+  background-color: #D4A017;
+  color: #1A1A1A;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #B88A10;
+}
+
+.card:last-of-type i {
+  font-size: 1.4rem;
+  color: #D4A017;
+}
+
+.card:last-of-type a:hover {
+  color: #B88A10;
+  transform: translateY(-2px);
+  transition: 0.2s ease;
+}
+
+.card:last-of-type ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+
+.hobby i {
+  font-size: 40px;
+  color: #D4A017;
+  margin-bottom: 10px;
+}
+
+.work-item i {
+  font-size: 24px;
+  color: #D4A017;
+  margin-left: 8px;
+}
+
+.hobbies-horizontal {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.hobby {
+  flex: 1 1 0;
+  min-width: 160px;
+  text-align: center;
+}
+
+.container {
+  width: 700px;
+  margin: 0 auto;
+}
+
+@media (max-width: 960px) {
+ 
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+ 
+  .container {
+    width: 300px;
+  }
+}
